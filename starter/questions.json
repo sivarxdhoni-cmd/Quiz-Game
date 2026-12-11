@@ -1,0 +1,418 @@
+[
+  {
+    "id": 1,
+    "category": "Geography",
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "answer": "Canberra",
+    "explain": "Canberra was built as the capital as a compromise between Sydney and Melbourne."
+  },
+  {
+    "id": 2,
+    "category": "Computing",
+    "question": "How many bits are there in one byte?",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "answer": "8",
+    "explain": "A byte is 8 bits; each bit is a 0 or a 1."
+  },
+  {
+    "id": 3,
+    "category": "Science",
+    "question": "Which planet is known as the Red Planet?",
+    "options": [
+      "Venus",
+      "Jupiter",
+      "Mars",
+      "Mercury"
+    ],
+    "answer": "Mars",
+    "explain": "Iron oxide (rust) in its soil and dust makes Mars look red."
+  },
+  {
+    "id": 4,
+    "category": "Science",
+    "question": "Which gas do plants take in from the air for photosynthesis?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "answer": "Carbon dioxide",
+    "explain": "Plants use carbon dioxide, water and sunlight to make sugar, and release oxygen."
+  },
+  {
+    "id": 5,
+    "category": "Maths",
+    "question": "What is 7 x 8?",
+    "options": [
+      "54",
+      "56",
+      "58",
+      "64"
+    ],
+    "answer": "56",
+    "explain": "7 x 8 = 56."
+  },
+  {
+    "id": 6,
+    "category": "India",
+    "question": "Who wrote \"Jana Gana Mana\", the national anthem of India?",
+    "options": [
+      "Bankim Chandra Chattopadhyay",
+      "Rabindranath Tagore",
+      "Sarojini Naidu",
+      "Muhammad Iqbal"
+    ],
+    "answer": "Rabindranath Tagore",
+    "explain": "Tagore wrote it in Bengali; it was adopted as the national anthem in 1950."
+  },
+  {
+    "id": 7,
+    "category": "Computing",
+    "question": "What does CPU stand for?",
+    "options": [
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Central Program Utility",
+      "Core Processing Unit"
+    ],
+    "answer": "Central Processing Unit",
+    "explain": "The CPU carries out the instructions of programs."
+  },
+  {
+    "id": 8,
+    "category": "Science",
+    "question": "At sea level, at what temperature does water boil?",
+    "options": [
+      "90 °C",
+      "100 °C",
+      "110 °C",
+      "120 °C"
+    ],
+    "answer": "100 °C",
+    "explain": "Higher up, the air pressure is lower, so water boils below 100 °C."
+  },
+  {
+    "id": 9,
+    "category": "Geography",
+    "question": "Which is the largest ocean on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean",
+      "Pacific Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "explain": "The Pacific is the largest and the deepest ocean."
+  },
+  {
+    "id": 10,
+    "category": "Maths",
+    "question": "What is the square root of 144?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": "12",
+    "explain": "12 x 12 = 144."
+  },
+  {
+    "id": 11,
+    "category": "Web",
+    "question": "Which language is used to style the look of web pages?",
+    "options": [
+      "HTML",
+      "CSS",
+      "SQL",
+      "Python"
+    ],
+    "answer": "CSS",
+    "explain": "HTML gives the structure, CSS the style and JavaScript the behaviour."
+  },
+  {
+    "id": 12,
+    "category": "Science",
+    "question": "What is the chemical symbol for gold?",
+    "options": [
+      "Go",
+      "Gd",
+      "Au",
+      "Ag"
+    ],
+    "answer": "Au",
+    "explain": "Au comes from aurum, the Latin word for gold. Ag is silver."
+  },
+  {
+    "id": 13,
+    "category": "History",
+    "question": "In which year did India become independent?",
+    "options": [
+      "1945",
+      "1947",
+      "1950",
+      "1952"
+    ],
+    "answer": "1947",
+    "explain": "India became independent on 15 August 1947."
+  },
+  {
+    "id": 14,
+    "category": "Biology",
+    "question": "Which organ pumps blood around the human body?",
+    "options": [
+      "Lungs",
+      "Liver",
+      "Heart",
+      "Kidneys"
+    ],
+    "answer": "Heart",
+    "explain": "The heart pumps blood through the arteries and veins."
+  },
+  {
+    "id": 15,
+    "category": "Maths",
+    "question": "Which is the smallest prime number?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": "2",
+    "explain": "A prime has exactly two divisors; 1 has only one, so 2 is the smallest prime."
+  },
+  {
+    "id": 16,
+    "category": "Web",
+    "question": "What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "High Tech Modern Language",
+      "HyperLink Text Management Language",
+      "Home Tool Markup Language"
+    ],
+    "answer": "HyperText Markup Language",
+    "explain": "HTML describes the structure of a web page."
+  },
+  {
+    "id": 17,
+    "category": "Space",
+    "question": "Which is the largest planet in our solar system?",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Neptune",
+      "Earth"
+    ],
+    "answer": "Jupiter",
+    "explain": "Jupiter has more than twice the mass of all the other planets put together."
+  },
+  {
+    "id": 18,
+    "category": "Maths",
+    "question": "How many sides does a hexagon have?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "6",
+    "explain": "\"Hexa\" means six."
+  },
+  {
+    "id": 19,
+    "category": "Computing",
+    "question": "Which data structure works on \"first in, first out\"?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Set"
+    ],
+    "answer": "Queue",
+    "explain": "A queue serves items in the order they arrive, like a line at a ticket counter."
+  },
+  {
+    "id": 20,
+    "category": "Computing",
+    "question": "What is the binary number 1010 in decimal?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "1010"
+    ],
+    "answer": "10",
+    "explain": "1010 in binary = 8 + 0 + 2 + 0 = 10."
+  },
+  {
+    "id": 21,
+    "category": "Science",
+    "question": "Which instrument measures air pressure?",
+    "options": [
+      "Thermometer",
+      "Barometer",
+      "Hygrometer",
+      "Anemometer"
+    ],
+    "answer": "Barometer",
+    "explain": "A hygrometer measures humidity and an anemometer measures wind speed."
+  },
+  {
+    "id": 22,
+    "category": "India",
+    "question": "What is the national animal of India?",
+    "options": [
+      "Lion",
+      "Elephant",
+      "Tiger",
+      "Peacock"
+    ],
+    "answer": "Tiger",
+    "explain": "The tiger has been the national animal since 1973; the peacock is the national bird."
+  },
+  {
+    "id": 23,
+    "category": "Science",
+    "question": "Which is the hardest natural substance?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Diamond",
+      "Quartz"
+    ],
+    "answer": "Diamond",
+    "explain": "Diamond is carbon arranged in a very strong crystal."
+  },
+  {
+    "id": 24,
+    "category": "Maths",
+    "question": "How many minutes are there in one day?",
+    "options": [
+      "1,240",
+      "1,440",
+      "1,640",
+      "3,600"
+    ],
+    "answer": "1,440",
+    "explain": "24 hours x 60 minutes = 1,440 minutes."
+  },
+  {
+    "id": 25,
+    "category": "Space",
+    "question": "Which Indian mission landed near the Moon's south pole in August 2023?",
+    "options": [
+      "Mangalyaan",
+      "Chandrayaan-2",
+      "Chandrayaan-3",
+      "Aditya-L1"
+    ],
+    "answer": "Chandrayaan-3",
+    "explain": "Chandrayaan-3's Vikram lander touched down on 23 August 2023."
+  },
+  {
+    "id": 26,
+    "category": "Computing",
+    "question": "Which keyword starts a function definition in Python?",
+    "options": [
+      "func",
+      "def",
+      "function",
+      "define"
+    ],
+    "answer": "def",
+    "explain": "def name(parameters): starts a function in Python."
+  },
+  {
+    "id": 27,
+    "category": "Science",
+    "question": "About how fast does light travel in a vacuum?",
+    "options": [
+      "3,000 km/s",
+      "30,000 km/s",
+      "300,000 km/s",
+      "3,000,000 km/s"
+    ],
+    "answer": "300,000 km/s",
+    "explain": "Light travels about 299,792 km every second in a vacuum."
+  },
+  {
+    "id": 28,
+    "category": "Geography",
+    "question": "Which is the highest mountain above sea level?",
+    "options": [
+      "K2",
+      "Kangchenjunga",
+      "Mount Everest",
+      "Lhotse"
+    ],
+    "answer": "Mount Everest",
+    "explain": "Mount Everest is about 8,849 m above sea level."
+  },
+  {
+    "id": 29,
+    "category": "Science",
+    "question": "Which gas makes up most of the air we breathe?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Argon"
+    ],
+    "answer": "Nitrogen",
+    "explain": "Nitrogen is about 78% of the air and oxygen about 21%."
+  },
+  {
+    "id": 30,
+    "category": "Web",
+    "question": "What does \"www\" stand for in a web address?",
+    "options": [
+      "World Wide Web",
+      "Wide World Web",
+      "Web World Wide",
+      "World Web Wide"
+    ],
+    "answer": "World Wide Web",
+    "explain": "Tim Berners-Lee proposed the World Wide Web in 1989."
+  },
+  {
+    "id": 31,
+    "category": "Maths",
+    "question": "What is 15% of 200?",
+    "options": [
+      "15",
+      "20",
+      "30",
+      "45"
+    ],
+    "answer": "30",
+    "explain": "10% of 200 is 20 and 5% is 10, so 15% is 30."
+  },
+  {
+    "id": 32,
+    "category": "Biology",
+    "question": "How many bones does an adult human body usually have?",
+    "options": [
+      "106",
+      "206",
+      "306",
+      "406"
+    ],
+    "answer": "206",
+    "explain": "Some bones that are separate in babies join together as they grow, leaving 206."
+  }
+]
